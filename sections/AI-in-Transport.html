@@ -3,20 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI in transport | AI in Everyday Life</title>
+    <title>AI in Transport</title>
     <link rel="stylesheet" href="../Page1/mainpage.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <span class="site-name">AI in Everyday Life</span>
-            <a class="overview-link" href="../Page1/mainpage.html">Back to overview</a>
-        </div>
+    <div id="progressBar"></div>
+
+    <header class="navbar">
+        <a href="../Page1/mainpage.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>AI in Everyday Life</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../Page1/mainpage.html">Overview</a>
+            <a href="EnquiryForm.html">Enquiry Form</a>
+        </nav>
     </header>
 
     <main class="container">
-        <h1 class="visually-hidden">AI in transport</h1>
-        <!-- Add the page content here. -->
+        <a href="../Page1/mainpage.html" class="back-link">&lsaquo; Back to Project Overview</a>
+        <h1 class="page-title">AI in transport</h1>
+        <p class="page-subtitle">Making travel safer, faster, and more efficient on roads and public transit.</p>
+
+        <section class="content-box reveal">
+            <h2>Key Applications</h2>
+            <ul>
+                <li><strong>Smart Navigation:</strong> Apps analyze live GPS data to predict traffic jams and suggest faster detours.</li>
+                <li><strong>Autonomous &amp; Assisted Driving:</strong> Cars use cameras, radar, and AI to detect lanes, pedestrians, and traffic signals.</li>
+                <li><strong>Public Transit Optimization:</strong> Cities forecast commuter demand to schedule buses and trains more efficiently.</li>
+            </ul>
+        </section>
+
+        <section class="content-box reveal">
+            <h2>Real-Life Examples</h2>
+            <p><strong>Google Maps</strong>, <strong>Waze</strong>, and driver-assistance features like automatic emergency braking and lane-keeping rely on AI every day.</p>
+            <button class="toggle-btn" onclick="toggleExample('transportExampleBox')">See How It Works</button>
+            <div id="transportExampleBox" class="hidden-details">
+                <strong>Behind the scenes:</strong> Navigation apps combine anonymized speed data from thousands of phones on the road with historical traffic patterns to estimate arrival times accurately.
+            </div>
+        </section>
     </main>
+
+    <script src="../Page1/mainpage.js"></script>
 </body>
 </html>

@@ -3,20 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI in education | AI in Everyday Life</title>
+    <title>AI in Education</title>
     <link rel="stylesheet" href="../Page1/mainpage.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <span class="site-name">AI in Everyday Life</span>
-            <a class="overview-link" href="../Page1/mainpage.html">Back to overview</a>
-        </div>
+    <div id="progressBar"></div>
+
+    <header class="navbar">
+        <a href="../Page1/mainpage.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>AI in Everyday Life</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../Page1/mainpage.html">Overview</a>
+            <a href="EnquiryForm.html">Enquiry Form</a>
+        </nav>
     </header>
 
     <main class="container">
-        <h1 class="visually-hidden">AI in education</h1>
-        <!-- Add the page content here. -->
+        <a href="../Page1/mainpage.html" class="back-link">&lsaquo; Back to Project Overview</a>
+        <h1 class="page-title">AI in education</h1>
+        <p class="page-subtitle">How Artificial Intelligence personalizes learning and supports both students and teachers.</p>
+
+        <section class="content-box reveal">
+            <h2>Key Applications</h2>
+            <ul>
+                <li><strong>Personalized Learning:</strong> Adaptive platforms adjust lesson difficulty based on each student's progress and weak areas.</li>
+                <li><strong>Automated Grading &amp; Feedback:</strong> AI grades quizzes and checks plagiarism quickly, giving teachers more time to mentor students.</li>
+                <li><strong>Accessibility Support:</strong> Real-time captions, text-to-speech, and instant translation help students with diverse learning needs.</li>
+            </ul>
+        </section>
+
+        <section class="content-box reveal">
+            <h2>Real-Life Examples</h2>
+            <p>Apps like <strong>Duolingo</strong> and <strong>Khan Academy's Khanmigo</strong> use AI to guide learners step-by-step instead of just giving away the final answer.</p>
+            <button class="toggle-btn" onclick="toggleExample('eduExampleBox')">See How It Works</button>
+            <div id="eduExampleBox" class="hidden-details">
+                <strong>Behind the scenes:</strong> When a student repeatedly misses a grammar rule or math step, the AI tracks those errors and generates targeted practice questions until the concept is mastered.
+            </div>
+        </section>
     </main>
+
+    <script src="../Page1/mainpage.js"></script>
 </body>
 </html>

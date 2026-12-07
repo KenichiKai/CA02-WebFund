@@ -3,20 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI in healthcare | AI in Everyday Life</title>
+    <title>AI in Healthcare</title>
     <link rel="stylesheet" href="../Page1/mainpage.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <span class="site-name">AI in Everyday Life</span>
-            <a class="overview-link" href="../Page1/mainpage.html">Back to overview</a>
-        </div>
+    <div id="progressBar"></div>
+
+    <header class="navbar">
+        <a href="../Page1/mainpage.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>AI in Everyday Life</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../Page1/mainpage.html">Overview</a>
+            <a href="EnquiryForm.html">Enquiry Form</a>
+        </nav>
     </header>
 
     <main class="container">
-        <h1 class="visually-hidden">AI in healthcare</h1>
-        <!-- Add the page content here. -->
+        <a href="../Page1/mainpage.html" class="back-link">&lsaquo; Back to Project Overview</a>
+        <h1 class="page-title">AI in healthcare</h1>
+        <p class="page-subtitle">Supporting doctors with faster diagnoses, smarter monitoring, and medical research.</p>
+
+        <section class="content-box reveal">
+            <h2>Key Applications</h2>
+            <ul>
+                <li><strong>Medical Imaging:</strong> AI helps radiologists spot early signs of tumors, fractures, or eye diseases in X-rays and MRI scans.</li>
+                <li><strong>Drug Discovery:</strong> Machine learning predicts how new chemical compounds behave, reducing the time needed to develop medicines.</li>
+                <li><strong>Wearable Health Monitoring:</strong> Smartwatches track heart rate and sleep patterns to alert users about irregular rhythms.</li>
+            </ul>
+        </section>
+
+        <section class="content-box reveal">
+            <h2>Real-Life Examples</h2>
+            <p>Hospitals use AI-assisted scan analysis tools to flag urgent cases, and devices like the <strong>Apple Watch</strong> or <strong>Fitbit</strong> detect abnormal heartbeats in real time.</p>
+            <button class="toggle-btn" onclick="toggleExample('healthExampleBox')">See How It Works</button>
+            <div id="healthExampleBox" class="hidden-details">
+                <strong>Behind the scenes:</strong> An AI model is trained on thousands of labeled medical scans so it can highlight suspicious areas for a human doctor to review and confirm.
+            </div>
+        </section>
     </main>
+
+    <script src="../Page1/mainpage.js"></script>
 </body>
 </html>

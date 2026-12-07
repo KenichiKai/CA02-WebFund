@@ -3,58 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Overview | AI in Everyday Life</title>
+    <title>AI in Everyday Life - Project Overview</title>
     <link rel="stylesheet" href="mainpage.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <span class="site-name">AI in Everyday Life</span>
-        </div>
+    <div id="progressBar"></div>
+
+    <header class="navbar">
+        <a href="mainpage.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>AI in Everyday Life</span>
+        </a>
+        <nav class="nav-links">
+            <a href="mainpage.html">Overview</a>
+            <a href="../sections/EnquiryForm.html">Enquiry Form</a>
+        </nav>
     </header>
 
-    <main class="container overview">
-        <h1>Project overview</h1>
+    <main class="container">
+        <h1 class="page-title">Project overview</h1>
+        <p class="page-subtitle">Explore how Artificial Intelligence works and how it shapes education, healthcare, transport, and our future.</p>
 
-        <nav aria-label="Project pages">
-            <ul class="page-grid">
-                <li>
-                    <a class="page-card page-card--intro" href="../sections/WhatIsAI.html">
-                        <span>What is AI?</span>
-                    </a>
-                </li>
-                <li>
-                    <a class="page-card page-card--education" href="../sections/AI-in-EDU.html">
-                        <span>AI in education</span>
-                    </a>
-                </li>
-                <li>
-                    <a class="page-card page-card--transport" href="../sections/AI-in-Transport.html">
-                        <span>AI in transport</span>
-                    </a>
-                </li>
-                <li>
-                    <a class="page-card page-card--healthcare" href="../sections/AI-in_Healthcare.html">
-                        <span>AI in healthcare</span>
-                    </a>
-                </li>
-                <li>
-                    <a class="page-card page-card--future" href="../sections/FutureImpacts.html">
-                        <span>Future impacts</span>
-                    </a>
-                </li>
-                <li>
-                    <a class="page-card page-card--enquiry" href="../sections/EnquiryForm.html">
-                        <span>Enquiry form</span>
-                    </a>
-                </li>
-                <li>
-                    <a class="page-card page-card--success" href="../sections/submission-success.html">
-                        <span>Submission success</span>
-                    </a>
-                </li>
-            </ul>
-        </nav>
+        <div class="card-grid">
+            <a href="../sections/WhatIsAI.html" class="topic-card">
+                <div class="card-banner bg-green">
+                    <span class="card-number">Part 1</span>
+                </div>
+                <div class="card-footer">
+                    <span>What is AI?</span>
+                    <span class="arrow">&rsaquo;</span>
+                </div>
+            </a>
+
+            <a href="../sections/AI-in-EDU.html" class="topic-card">
+                <div class="card-banner bg-orange">
+                    <span class="card-number">Part 2</span>
+                </div>
+                <div class="card-footer">
+                    <span>AI in education</span>
+                    <span class="arrow">&rsaquo;</span>
+                </div>
+            </a>
+
+            <a href="../sections/AI-in-Transport.html" class="topic-card">
+                <div class="card-banner bg-blue">
+                    <span class="card-number">Part 3</span>
+                </div>
+                <div class="card-footer">
+                    <span>AI in transport</span>
+                    <span class="arrow">&rsaquo;</span>
+                </div>
+            </a>
+
+            <a href="../sections/AI-in_Healthcare.html" class="topic-card">
+                <div class="card-banner bg-pink">
+                    <span class="card-number">Part 4</span>
+                </div>
+                <div class="card-footer">
+                    <span>AI in healthcare</span>
+                    <span class="arrow">&rsaquo;</span>
+                </div>
+            </a>
+
+            <a href="../sections/FutureImpacts.html" class="topic-card">
+                <div class="card-banner bg-purple">
+                    <span class="card-number">Part 5</span>
+                </div>
+                <div class="card-footer">
+                    <span>Future impacts</span>
+                    <span class="arrow">&rsaquo;</span>
+                </div>
+            </a>
+
+            <a href="../sections/EnquiryForm.html" class="topic-card">
+                <div class="card-banner bg-mint">
+                    <span class="card-number">Form</span>
+                </div>
+                <div class="card-footer">
+                    <span>Enquiry form</span>
+                    <span class="arrow">&rsaquo;</span>
+                </div>
+            </a>
+        </div>
     </main>
+
+    <script src="mainpage.js"></script>
 </body>
 </html>

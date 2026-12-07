@@ -3,20 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>What is AI? | AI in Everyday Life</title>
+    <title>What is AI?</title>
     <link rel="stylesheet" href="../Page1/mainpage.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <span class="site-name">AI in Everyday Life</span>
-            <a class="overview-link" href="../Page1/mainpage.html">Back to overview</a>
-        </div>
+    <div id="progressBar"></div>
+
+    <header class="navbar">
+        <a href="../Page1/mainpage.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>AI in Everyday Life</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../Page1/mainpage.html">Overview</a>
+            <a href="EnquiryForm.html">Enquiry Form</a>
+        </nav>
     </header>
 
     <main class="container">
-        <h1 class="visually-hidden">What is AI?</h1>
-        <!-- Add the page content here. -->
+        <a href="../Page1/mainpage.html" class="back-link">&lsaquo; Back to Project Overview</a>
+        <h1 class="page-title">What is AI?</h1>
+        <p class="page-subtitle">Understanding Artificial Intelligence and where you already see it every day.</p>
+
+        <section class="content-box reveal">
+            <h2>Definition of Artificial Intelligence</h2>
+            <p>Artificial Intelligence (AI) refers to computer systems designed to perform tasks that normally require human intelligence, such as recognizing speech, learning from patterns, making decisions, and solving problems.</p>
+            <p>Instead of following only fixed rules, modern AI systems improve their accuracy by analyzing large amounts of data.</p>
+        </section>
+
+        <section class="content-box reveal">
+            <h2>Real-Life Examples</h2>
+            <ul>
+                <li><strong>Voice Assistants:</strong> Siri, Google Assistant, and Alexa understand spoken commands and answer questions.</li>
+                <li><strong>Recommendation Engines:</strong> Netflix, Spotify, and YouTube suggest shows, songs, and videos based on your watch history.</li>
+                <li><strong>Spam Filters &amp; Face Unlock:</strong> Email apps block junk mail automatically, and smartphones recognize faces to unlock securely.</li>
+            </ul>
+            <button class="toggle-btn" onclick="toggleExample('aiExampleBox')">See How It Works</button>
+            <div id="aiExampleBox" class="hidden-details">
+                <strong>Behind the scenes:</strong> When you unlock your phone with Face ID, an AI model maps key facial features into numbers and compares them against your saved profile in milliseconds.
+            </div>
+        </section>
     </main>
+
+    <script src="../Page1/mainpage.js"></script>
 </body>
 </html>

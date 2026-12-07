@@ -3,20 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Future impacts | AI in Everyday Life</title>
+    <title>Future Impacts of AI</title>
     <link rel="stylesheet" href="../Page1/mainpage.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <span class="site-name">AI in Everyday Life</span>
-            <a class="overview-link" href="../Page1/mainpage.html">Back to overview</a>
-        </div>
+    <div id="progressBar"></div>
+
+    <header class="navbar">
+        <a href="../Page1/mainpage.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>AI in Everyday Life</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../Page1/mainpage.html">Overview</a>
+            <a href="EnquiryForm.html">Enquiry Form</a>
+        </nav>
     </header>
 
     <main class="container">
-        <h1 class="visually-hidden">Future impacts</h1>
-        <!-- Add the page content here. -->
+        <a href="../Page1/mainpage.html" class="back-link">&lsaquo; Back to Project Overview</a>
+        <h1 class="page-title">Future impacts</h1>
+        <p class="page-subtitle">Opportunities and responsibilities as Artificial Intelligence continues to evolve.</p>
+
+        <section class="content-box reveal">
+            <h2>Opportunities Ahead</h2>
+            <ul>
+                <li><strong>New Careers &amp; Productivity:</strong> Routine tasks will be automated, creating demand for skills in AI safety, data analysis, and creative problem-solving.</li>
+                <li><strong>Sustainability:</strong> AI helps forecast solar and wind power output and reduces energy waste in smart buildings.</li>
+                <li><strong>Scientific Breakthroughs:</strong> Faster simulations accelerate progress in climate modeling, materials science, and medicine.</li>
+            </ul>
+        </section>
+
+        <section class="content-box reveal">
+            <h2>Challenges &amp; Ethics</h2>
+            <ul>
+                <li><strong>Privacy &amp; Security:</strong> Protecting personal data and detecting AI-generated deepfakes or scams.</li>
+                <li><strong>Fairness &amp; Bias:</strong> Ensuring AI systems are trained on balanced data so decisions remain fair to everyone.</li>
+            </ul>
+            <button class="toggle-btn" onclick="toggleExample('futureExampleBox')">See Why Ethics Matter</button>
+            <div id="futureExampleBox" class="hidden-details">
+                <strong>Behind the scenes:</strong> Because AI learns from historical human data, biased training data can lead to unfair outcomes in hiring or lending unless humans actively test and audit the system.
+            </div>
+        </section>
     </main>
+
+    <script src="../Page1/mainpage.js"></script>
 </body>
 </html>

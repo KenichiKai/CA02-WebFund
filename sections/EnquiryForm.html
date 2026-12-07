@@ -3,20 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Enquiry form | AI in Everyday Life</title>
+    <title>Enquiry Form</title>
     <link rel="stylesheet" href="../Page1/mainpage.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="container header-inner">
-            <span class="site-name">AI in Everyday Life</span>
-            <a class="overview-link" href="../Page1/mainpage.html">Back to overview</a>
-        </div>
+    <div id="progressBar"></div>
+
+    <header class="navbar">
+        <a href="../Page1/mainpage.html" class="brand">
+            <span class="brand-dot"></span>
+            <span>AI in Everyday Life</span>
+        </a>
+        <nav class="nav-links">
+            <a href="../Page1/mainpage.html">Overview</a>
+            <a href="EnquiryForm.html">Enquiry Form</a>
+        </nav>
     </header>
 
     <main class="container">
-        <h1 class="visually-hidden">Enquiry form</h1>
-        <!-- Add the page content here. -->
+        <a href="../Page1/mainpage.html" class="back-link">&lsaquo; Back to Project Overview</a>
+        <h1 class="page-title">Enquiry form</h1>
+        <p class="page-subtitle">Have a question about AI? Fill in your choices below and view your summary after submitting.</p>
+
+        <div class="content-box reveal">
+            <form onsubmit="return submitEnquiry()">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="name@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="userRole">Who are you?</label>
+                    <select id="userRole" required>
+                        <option value="Student">Student</option>
+                        <option value="Educator">Educator</option>
+                        <option value="Working Professional">Working Professional</option>
+                        <option value="General Public">General Public</option>
+                    </select>
+                </div>
+
+                <div class="form-group choice-group">
+                    <label>Which AI topics interest you most?</label>
+                    <label><input type="checkbox" name="topics" value="What is AI?"> What is AI?</label>
+                    <label><input type="checkbox" name="topics" value="AI in Education"> AI in Education</label>
+                    <label><input type="checkbox" name="topics" value="AI in Healthcare"> AI in Healthcare</label>
+                    <label><input type="checkbox" name="topics" value="AI in Transport"> AI in Transport</label>
+                    <label><input type="checkbox" name="topics" value="Future Impacts"> Future Impacts</label>
+                </div>
+
+                <div class="form-group choice-group">
+                    <label>Preferred Contact Method</label>
+                    <label><input type="radio" name="contactMethod" value="Email" checked> Email</label>
+                    <label><input type="radio" name="contactMethod" value="Phone"> Phone</label>
+                    <label><input type="radio" name="contactMethod" value="Online Meeting"> Online Meeting</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Question or Feedback</label>
+                    <textarea id="message" rows="4" placeholder="Write your enquiry here..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Enquiry</button>
+            </form>
+        </div>
     </main>
+
+    <script src="../Page1/mainpage.js"></script>
 </body>
 </html>
